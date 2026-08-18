@@ -18,3 +18,22 @@ def test_calculate_unknown_operation():
 2. Умножение
 Но будет круто, если ты сможешь придумать и добавить дополнительные тесты
 '''
+def test_calculate_umnozhenie():
+    assert calculate(5, 5, '*') == 25
+
+def test_calculate_vychitanie():
+    assert calculate(5, 5, '-') == 0
+
+def test_calculate_stepen():
+    assert calculate(5, 2, '**') == 25
+
+def test_calculate_delenie_na_nol():
+    assert calculate(5, 0, '/') == "Ошибка: Деление на ноль."
+
+
+
+def test_calculate_delenie_nacelo():
+    assert calculate(3, 2, '//') == 1
+    assert calculate(5, 0, '//') == "Ошибка: Деление на ноль."
+
+
