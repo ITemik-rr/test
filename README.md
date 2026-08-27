@@ -31,3 +31,12 @@ python calculator_program.py
 ## Автор
 
 Kodland
+ ## Тесты
+ 1. Сложение (test_calculate_addition)
+ 2. Деление (test_calculate_division)
+ 3. Неизвестная операция (test_calculate_unknown_operation)
+ 4. Вычитание (test_calculate_vychitanie)
+ 5. Умножение (test_calculate_umnozhenie)
+ 6. Степень (test_calculate_stepen)
+ 7. Деление нацело на целое число и на 0 (test_calculate_delenie_nacelo)
+ 8. Деление на ноль (test_calculate_delenie_na_nol)
